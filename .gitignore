@@ -29,3 +29,5 @@ Other generated files
 
 /captures/
 .externalNativeBuild/
+
+gradle.properties
