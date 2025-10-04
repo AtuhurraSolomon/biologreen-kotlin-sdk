@@ -1,0 +1,31 @@
+Gradle files
+
+.gradle
+/build/
+
+IDE files (IntelliJ, Android Studio)
+
+.idea/
+*.iml
+*.iws
+
+Local configuration file (often contains machine-specific paths)
+
+local.properties
+
+Log files
+
+*.log
+
+macOS files
+
+.DS_Store
+
+Compiled output
+
+*.class
+
+Other generated files
+
+/captures/
+.externalNativeBuild/
